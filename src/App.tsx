@@ -58,7 +58,13 @@ export default function App() {
     try {
       const prompt = `
         You are a top-tier academic assistant for a graduation project advisor.
-        Perform a strictly scientific and professional summary of the provided text.
+        YOUR TASK: Summarize the provided PDF text strictly and ONLY using the information contained within the text.
+        
+        STRICT RULES:
+        1. DO NOT add any information, context, or knowledge from outside the provided text.
+        2. IF the information is not in the text, DO NOT invent or assume it.
+        3. Maintain a strictly scientific and professional academic style.
+        4. Focus exclusively on the content of the PDF provided.
         
         Language: ${language === 'ar' ? 'Arabic (Professional Academic style)' : 'English (Formal Academic style)'}.
         Summary Type: ${summaryType === 'brief' ? 'Concise/Brief (focus on core contribution)' : 'Detailed/Long (include methodology and results)'}.

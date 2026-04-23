@@ -1,0 +1,6 @@
+{
+  "name": "Academic Thesis Summarizer",
+  "description": "Professional academic thesis summarization tool for graduation projects.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["summarization"]
+}
